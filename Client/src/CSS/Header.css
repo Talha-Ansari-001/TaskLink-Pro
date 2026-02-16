@@ -1,0 +1,92 @@
+/* ===== HEADER ===== */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #4f46e5;
+  cursor: pointer;
+}
+
+#navi {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navlinking {
+  text-decoration: none;
+  font-weight: 500;
+  color: #444;
+  transition: 0.2s;
+}
+
+.navlinking:hover {
+  color: #4f46e5;
+}
+
+.active-link {
+  color: #4f46e5;
+  border-bottom: 2px solid #4f46e5;
+  padding-bottom: 4px;
+}
+
+/* Login menu */
+.login-wrapper {
+  position: relative;
+}
+
+#login {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#loginIcon {
+  width: 26px;
+}
+
+.logout-menu {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  padding: 10px;
+  display: none;
+  flex-direction: column;
+}
+
+.logout-menu.open {
+  display: flex;
+}
+
+.logout-btn,
+.cancel-btn {
+  border: none;
+  padding: 8px 14px;
+  margin: 5px 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+}
+.cancel-btn {
+  background: #e5e7eb;
+}

@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fb;
+}
+
+h2,
+h3,
+h4 {
+  margin: 0;
+}

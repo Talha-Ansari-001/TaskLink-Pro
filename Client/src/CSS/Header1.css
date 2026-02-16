@@ -1,0 +1,101 @@
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.5vh 11vw;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.15);
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+#title {
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #2d3748;
+  font-size: 3vh;
+  cursor: pointer;
+}
+
+#navi {
+  display: flex;
+  align-items: center;
+  column-gap: 4vh;
+}
+
+.navlinking {
+  text-decoration: none;
+  color: goldenrod;
+  font-size: 2.2vh;
+  transition: color 0.2s ease;
+}
+
+.navlinking:hover {
+  color: #b8860b;
+}
+
+.active-link {
+  color: grey;
+}
+
+.login-wrapper {
+  position: relative;
+}
+
+#login {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: 8vw;
+  font-size: 2vh;
+  gap: 6px;
+  cursor: pointer;
+}
+
+#loginIcon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Logout dropdown */
+
+.logout-menu {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px -16px rgba(15, 23, 42, 0.55);
+  padding: 8px 10px;
+  z-index: 50;
+  min-width: 140px;
+  display: none;
+}
+
+.logout-menu.open {
+  display: block;
+}
+
+.logout-btn,
+.cancel-btn {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.85rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.logout-btn {
+  background-color: #fed7d7;
+  color: #c53030;
+  margin-bottom: 4px;
+}
+
+.cancel-btn {
+  background-color: #edf2f7;
+  color: #4a5568;
+}
